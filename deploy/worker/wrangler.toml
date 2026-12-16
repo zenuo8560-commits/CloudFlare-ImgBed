@@ -28,6 +28,11 @@ not_found_handling = "single-page-application"
 [images]
 binding = "IMAGES"
 
+[[d1_databases]]
+binding = "img_d1"  # 变量名必须是 img_d1
+database_name = "img_d1"
+database_id = "51ef79dc-59b1-4b34-9f50-6a17885da88d"
+
 [vars]
 # AI_CONFIG_SECRET 请配置为 Secret，值为至少 32 个字符的随机密钥。
 # TG_BOT_TOKEN = ""
